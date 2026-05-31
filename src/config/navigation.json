@@ -1,0 +1,28 @@
+[
+  {
+    "label": "Dashboard",
+    "id": "dashboard"
+  },
+  {
+    "label": "Academics",
+    "children": [
+      {
+        "id": "students",
+        "label": "Students"
+      },
+      {
+        "id": "classes",
+        "label": "Classes"
+      }
+    ]
+  },
+  {
+    "label": "CRM",
+    "children": [
+      {
+        "id": "leads",
+        "label": "Leads"
+      }
+    ]
+  }
+]
